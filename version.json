@@ -1,8 +1,8 @@
 {
- "versionCode": 12,
- "versionName": "1.2",
- "notes": "شاشات ترحيب جديدة: القراءات العشر، ومكتبة التفاسير، وخلاصتها.",
- "apk": "alqiraat-1.2.apk",
- "sha256": "8b45bcdaf6be5762deb298544af8f59fbb634a6cd267cc6162108046035db7bd",
- "size": 6609548
+ "versionCode": 13,
+ "versionName": "1.3",
+ "notes": "الأجزاء 27 و28 و29: من الذاريات إلى المرسلات",
+ "apk": "alqiraat-1.3.apk",
+ "sha256": "f066aefba41b25ff235cbd85e249428d3c041b7f5af6047f6988bf38d0a816ab",
+ "size": 17782324
 }
