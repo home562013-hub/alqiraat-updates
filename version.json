@@ -1,8 +1,8 @@
 {
- "versionCode": 11,
- "versionName": "1.1",
- "notes": "لوجو جديد: القرآن الكريم بخط الثلث، للأيقونة وشاشة الترحيب.",
- "apk": "alqiraat-1.1.apk",
- "sha256": "ea337447ad088c6cccaf9f5ec7c712cc78abc0a751aa6ec881cc8eca7c888c4b",
- "size": 7135646
+ "versionCode": 12,
+ "versionName": "1.2",
+ "notes": "شاشات ترحيب جديدة: القراءات العشر، ومكتبة التفاسير، وخلاصتها.",
+ "apk": "alqiraat-1.2.apk",
+ "sha256": "8b45bcdaf6be5762deb298544af8f59fbb634a6cd267cc6162108046035db7bd",
+ "size": 6609548
 }
