@@ -1,8 +1,8 @@
 {
- "versionCode": 13,
- "versionName": "1.3",
- "notes": "الأجزاء 27 و28 و29: من الذاريات إلى المرسلات",
- "apk": "alqiraat-1.3.apk",
- "sha256": "f066aefba41b25ff235cbd85e249428d3c041b7f5af6047f6988bf38d0a816ab",
- "size": 17782324
+ "versionCode": 14,
+ "versionName": "1.4",
+ "notes": "الأجزاء من 20 إلى 26 كاملة: الصفحات والقراءات والتفاسير والظلال وأسباب النزول وكتب السور.",
+ "apk": "alqiraat-1.4.apk",
+ "sha256": "3351be3aadc7bc971aa4093d5baace4a70cd6d5ebdd1802703c0dc133db9652d",
+ "size": 48055862
 }
