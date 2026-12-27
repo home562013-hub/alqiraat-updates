@@ -1,8 +1,8 @@
 {
- "versionCode": 14,
- "versionName": "1.4",
- "notes": "الأجزاء من 20 إلى 26 كاملة: الصفحات والقراءات والتفاسير والظلال وأسباب النزول وكتب السور.",
- "apk": "alqiraat-1.4.apk",
- "sha256": "3351be3aadc7bc971aa4093d5baace4a70cd6d5ebdd1802703c0dc133db9652d",
- "size": 48055862
+ "versionCode": 15,
+ "versionName": "1.5",
+ "notes": "سورتا النمل والقصص: خلاصة أعمق لكل آية، ومختصر الطبري",
+ "apk": "alqiraat-1.5.apk",
+ "sha256": "5084c2676ceea32deb4938a9dda8fb7f7e92997fa0964cce22c080f7d8371f5b",
+ "size": 48107570
 }
