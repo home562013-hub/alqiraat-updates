@@ -1,8 +1,8 @@
 {
- "versionCode": 17,
- "versionName": "1.7",
- "notes": "أزرار المراجع أصغر، وكلام المفسّر كامل في سورتي النمل والقصص.",
- "apk": "alqiraat-1.7.apk",
- "sha256": "d13eabd0c9ed5d59e6888b0c8a5ca31be6ef8f49adce22e63af29051b09a529a",
+ "versionCode": 18,
+ "versionName": "1.8",
+ "notes": "زر قراءة بالصوت جنب مختصر الطبري في سورة القصص.",
+ "apk": "alqiraat-1.8.apk",
+ "sha256": "5ecd26000be33cbd4b23d9dff81614a9a666180a161f783e8a0e1d210f4cf3e8",
  "size": 48107570
 }
