@@ -1,8 +1,8 @@
 {
- "versionCode": 16,
- "versionName": "1.6",
- "notes": "الخلاصة صفحة مفتوحة، وكلام المفسّر كامل عند الضغط على اسم الكتاب. القصص ٧ أول آية بالشكل الجديد.",
- "apk": "alqiraat-1.6.apk",
- "sha256": "20eef68fe9a7766ebc82d61970fc1bcab0073fbf5d37038bd8b881296f6bdf68",
+ "versionCode": 17,
+ "versionName": "1.7",
+ "notes": "أزرار المراجع أصغر، وكلام المفسّر كامل في سورتي النمل والقصص.",
+ "apk": "alqiraat-1.7.apk",
+ "sha256": "d13eabd0c9ed5d59e6888b0c8a5ca31be6ef8f49adce22e63af29051b09a529a",
  "size": 48107570
 }
