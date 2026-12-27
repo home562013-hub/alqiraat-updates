@@ -1,8 +1,8 @@
 {
- "versionCode": 15,
- "versionName": "1.5",
- "notes": "سورتا النمل والقصص: خلاصة أعمق لكل آية، ومختصر الطبري",
- "apk": "alqiraat-1.5.apk",
- "sha256": "5084c2676ceea32deb4938a9dda8fb7f7e92997fa0964cce22c080f7d8371f5b",
+ "versionCode": 16,
+ "versionName": "1.6",
+ "notes": "الخلاصة صفحة مفتوحة، وكلام المفسّر كامل عند الضغط على اسم الكتاب. القصص ٧ أول آية بالشكل الجديد.",
+ "apk": "alqiraat-1.6.apk",
+ "sha256": "20eef68fe9a7766ebc82d61970fc1bcab0073fbf5d37038bd8b881296f6bdf68",
  "size": 48107570
 }
