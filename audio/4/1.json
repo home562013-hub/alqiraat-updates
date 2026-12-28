@@ -1,0 +1,77 @@
+{
+ "surah": 1,
+ "book": "tabari",
+ "voice": "Charon",
+ "passages": [
+  {
+   "ayahs": [
+    1,
+    1
+   ],
+   "text": "cbabb5033d864a38237b0d621c8e546d",
+   "file": "1-0efe9908.mp3",
+   "seconds": 1859.9,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    2,
+    2
+   ],
+   "text": "8227768e79dddec39cf0335fc03a2fab",
+   "file": "2-50adfb1f.mp3",
+   "seconds": 643.0,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    3,
+    3
+   ],
+   "text": "d1490ebd170d374d7f7f693f6e42a67f",
+   "file": "3-d8fe035f.mp3",
+   "seconds": 212.9,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    4,
+    4
+   ],
+   "text": "29726631dbab25cfc6c41ebddbc97528",
+   "file": "4-9d8565e7.mp3",
+   "seconds": 760.8,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    5,
+    5
+   ],
+   "text": "1bc115a750b2d462f37dc7131aee34c5",
+   "file": "5-10239030.mp3",
+   "seconds": 583.0,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    6,
+    6
+   ],
+   "text": "553820557d5c10b9efd1b1247ab946f0",
+   "file": "6-9ad30ce6.mp3",
+   "seconds": 627.5,
+   "model": "gemini-3.8-flash-lite-tts+gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    7,
+    7
+   ],
+   "text": "586d4e51b81ef6ed211212755cca76f1",
+   "file": "7-f390ee86.mp3",
+   "seconds": 2045.4,
+   "model": "gemini-3.8-flash-lite-tts+gemini-3.8-flash-tts"
+  }
+ ]
+}
