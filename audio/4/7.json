@@ -105,6 +105,36 @@
   },
   {
    "ayahs": [
+    11,
+    11
+   ],
+   "text": "aaef2d6c552bbc34b4f80ececafb65a3",
+   "file": "11-c6c64ad9.mp3",
+   "seconds": 435.8,
+   "model": "gemini-3.8-flash-lite-tts+gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    12,
+    12
+   ],
+   "text": "976af835d3bd362b0fcae448001e32d3",
+   "file": "12-32ef0ecb.mp3",
+   "seconds": 617.1,
+   "model": "gemini-3.8-flash-lite-tts+gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    13,
+    13
+   ],
+   "text": "f28d6204278029cb225bbe5423871e57",
+   "file": "13-5e8edad2.mp3",
+   "seconds": 68.4,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
     14,
     15
    ],
@@ -182,6 +212,366 @@
    "file": "22-91ae6fb0.mp3",
    "seconds": 353.6,
    "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    23,
+    23
+   ],
+   "text": "cd80d79abf8e910ccefffc2dc85369e4",
+   "file": "23-6fb839b3.mp3",
+   "seconds": 96.1,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    24,
+    24
+   ],
+   "text": "5a97a571699375c1ad373752b987ac37",
+   "file": "24-55743356.mp3",
+   "seconds": 138.0,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    25,
+    25
+   ],
+   "text": "35d8d2eb319f1bfc213874745d2ad5d0",
+   "file": "25-ad85e91b.mp3",
+   "seconds": 31.1,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    26,
+    26
+   ],
+   "text": "c91e1e7982b78e6c31776b251dab2451",
+   "file": "26-6dc9b729.mp3",
+   "seconds": 758.0,
+   "model": "gemini-3.8-flash-lite-tts+gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    27,
+    27
+   ],
+   "text": "59d30d2d6537104a47534f6208bb0ffe",
+   "file": "27-46c6ac3d.mp3",
+   "seconds": 278.2,
+   "model": "gemini-3.8-flash-lite-tts+gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    28,
+    28
+   ],
+   "text": "fadf8acb485b105e0312dd1ef74f5f82",
+   "file": "28-33d825fd.mp3",
+   "seconds": 130.0,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    29,
+    30
+   ],
+   "text": "0160c365c97246e53016c6f73d00ad30",
+   "file": "29-30-30111493.mp3",
+   "seconds": 613.1,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    31,
+    31
+   ],
+   "text": "5a66ec28d5aaa8133b3315808c378a21",
+   "file": "31-47622449.mp3",
+   "seconds": 367.3,
+   "model": "gemini-3.8-flash-lite-tts+gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    32,
+    32
+   ],
+   "text": "5e52278fb4f34c07853eaa1aa66dc44a",
+   "file": "32-ed718591.mp3",
+   "seconds": 526.9,
+   "model": "gemini-3.8-flash-lite-tts+gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    33,
+    33
+   ],
+   "text": "af1f57b413bf8c44de8767bf8309fbcc",
+   "file": "33-dfb51937.mp3",
+   "seconds": 137.5,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    34,
+    34
+   ],
+   "text": "53d515c26128b347ed5ab1ce6e502eff",
+   "file": "34-58d48e11.mp3",
+   "seconds": 74.5,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    35,
+    35
+   ],
+   "text": "7a8fc66925b97eebc460b692a5b98fc4",
+   "file": "35-de21698c.mp3",
+   "seconds": 174.8,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    36,
+    36
+   ],
+   "text": "aa44260d7d7f610ec330e236294aed09",
+   "file": "36-91b78c2a.mp3",
+   "seconds": 21.4,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    37,
+    37
+   ],
+   "text": "981794fe1ee183aded2270ec7648f359",
+   "file": "37-862052a8.mp3",
+   "seconds": 456.1,
+   "model": "gemini-3.8-flash-lite-tts+gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    38,
+    38
+   ],
+   "text": "6198ede9132d1443a6b0b79756133a12",
+   "file": "38-b7fd8812.mp3",
+   "seconds": 256.3,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    39,
+    39
+   ],
+   "text": "a0eb0f6b808b6ab4f5ebe7e6974fd2cd",
+   "file": "39-d30e6c4b.mp3",
+   "seconds": 147.2,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    40,
+    40
+   ],
+   "text": "33aec2a45f52a8f09e351d6a8d210184",
+   "file": "40-71179a8f.mp3",
+   "seconds": 854.4,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    42,
+    42
+   ],
+   "text": "b3d5a47383202bb233e83ae629cfa174",
+   "file": "42-8c28721f.mp3",
+   "seconds": 53.0,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    43,
+    43
+   ],
+   "text": "1dccd2a75f2d7a33799051f716a5c70f",
+   "file": "43-81b71735.mp3",
+   "seconds": 553.7,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    44,
+    44
+   ],
+   "text": "7de9baa803d14ff7cb1cf917713c5da7",
+   "file": "44-8e246f72.mp3",
+   "seconds": 205.0,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    45,
+    45
+   ],
+   "text": "6816af85f9952e87c10a9faf7c186d4e",
+   "file": "45-1d886dd7.mp3",
+   "seconds": 60.0,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    46,
+    46
+   ],
+   "text": "878f1c9d9603934d2526e48b4cb9a05c",
+   "file": "46-62f74170.mp3",
+   "seconds": 1127.4,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    47,
+    47
+   ],
+   "text": "b79d9d2c60a4fbf44a4251eb7e1e5047",
+   "file": "47-77b4d209.mp3",
+   "seconds": 72.3,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    48,
+    48
+   ],
+   "text": "bdeb04429968121a7465aa4ea0395300",
+   "file": "48-8cce647a.mp3",
+   "seconds": 113.4,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    49,
+    49
+   ],
+   "text": "cce9b273898e0552335bec663c948ee9",
+   "file": "49-45337aa5.mp3",
+   "seconds": 388.1,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    50,
+    50
+   ],
+   "text": "1a682996e101108e86f3b4c739662021",
+   "file": "50-7aa8fbbf.mp3",
+   "seconds": 99.5,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    51,
+    51
+   ],
+   "text": "5796f45d6c392dd51405e250d2814155",
+   "file": "51-678f32b2.mp3",
+   "seconds": 173.8,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    52,
+    52
+   ],
+   "text": "de17055c2ac344f82453bd76db03efa9",
+   "file": "52-56ef1bbb.mp3",
+   "seconds": 84.2,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    53,
+    53
+   ],
+   "text": "7e78762c24c3b4357004bf85421504bd",
+   "file": "53-0a4c4d43.mp3",
+   "seconds": 293.4,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    54,
+    54
+   ],
+   "text": "cc920e0eb70e61d74e110c4c6aa35599",
+   "file": "54-fe53ce8e.mp3",
+   "seconds": 141.7,
+   "model": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "ayahs": [
+    55,
+    55
+   ],
+   "text": "592710c28711bf020600b41ddbb91da4",
+   "file": "55-9f48702b.mp3",
+   "seconds": 157.5,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    56,
+    56
+   ],
+   "text": "9216d68cd026f1562b21a971bdd13b86",
+   "file": "56-8f320c06.mp3",
+   "seconds": 230.1,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    57,
+    57
+   ],
+   "text": "d67ee697a2b5b81be747d44cb03eb91d",
+   "file": "57-396c75c7.mp3",
+   "seconds": 368.7,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    58,
+    58
+   ],
+   "text": "0bb41839786c87cebf31acd8ba820895",
+   "file": "58-21a5e972.mp3",
+   "seconds": 258.0,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    59,
+    59
+   ],
+   "text": "827a5f84c9a34edb951e9e87f7f7acf5",
+   "file": "59-bf4bd9fa.mp3",
+   "seconds": 115.0,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    60,
+    60
+   ],
+   "text": "a21bc180e147294673ce2f0017ddfde5",
+   "file": "60-6d1132ba.mp3",
+   "seconds": 25.8,
+   "model": "gemini-3.8-flash-tts"
   }
  ]
 }
