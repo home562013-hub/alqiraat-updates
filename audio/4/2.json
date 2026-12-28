@@ -1,0 +1,17 @@
+{
+ "surah": 2,
+ "book": "tabari",
+ "voice": "Charon",
+ "passages": [
+  {
+   "ayahs": [
+    1,
+    1
+   ],
+   "text": "eaf1cd9c50fa5b40db28cce0943b8e14",
+   "file": "1-5ae71b3e.mp3",
+   "seconds": 2002.0,
+   "model": "gemini-3.8-flash-lite-tts"
+  }
+ ]
+}
