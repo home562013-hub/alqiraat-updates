@@ -735,6 +735,16 @@
   },
   {
    "ayahs": [
+    77,
+    77
+   ],
+   "text": "764117e3cf17b5ad51f1972646d7a990",
+   "file": "77-4f30f154.mp3",
+   "seconds": 418.7,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
     78,
     78
    ],
