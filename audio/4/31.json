@@ -312,6 +312,16 @@
    "file": "33-b6ac4504.mp3",
    "seconds": 97.4,
    "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
+    34,
+    34
+   ],
+   "text": "1a992b49f9ea6f4c656e82c37be3b96f",
+   "file": "34-dc402238.mp3",
+   "seconds": 379.9,
+   "model": "gemini-3.8-flash-tts"
   }
  ]
 }

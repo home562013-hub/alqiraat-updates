@@ -15,6 +15,16 @@
   },
   {
    "ayahs": [
+    2,
+    2
+   ],
+   "text": "640de2d33f4c43a68144a00d6f788e4e",
+   "file": "2-4676c4af.mp3",
+   "seconds": 953.4,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "ayahs": [
     3,
     3
    ],
